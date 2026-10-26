@@ -24,11 +24,6 @@ Analyzed weakness of Baptista cryptosystem, and provide mathematical solution fo
 - **Advisor:** [Dr. Gholamreza Rokni Lamouki](https://scholar.google.com/citations?user=u3GzOMEAAAAJ&hl=en)
 - **Project Source:** [github.com/aliztty/Chaotic_Cryptography](https://github.com/aliztty/Chaotic_Cryptography)
 
-### ATM Simulator
-A python GUI, simulate bank accounts management with a basic backend database.
-
-- **Repository:** [github.com/aliztty/Atmp](https://github.com/aliztty/Atmp)
-
 ---
 
 ## Contact
