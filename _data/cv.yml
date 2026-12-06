@@ -1,0 +1,110 @@
+cv:
+  name: Ali Zare
+  label: M.Sc. Student in Mathematics
+  email: ali.zare.mh@gmail.com
+  website: alizz@aut.ac.ir
+  location: Tehran, Iran
+  image: ""
+  summary: Mathematician working on chaotic dynamical systems and their cryptographic consequences. B.Sc. thesis on the cryptanalysis of the Baptista chaos-based cipher (grade 20/20); currently exploring both cryptography and manifold learning to find where my mathematics fits best.
+
+  social_networks:
+    - network: GitHub
+      username: aliztty
+    - network: LinkedIn
+      username: aliztty
+
+  address:
+    city: Tehran
+    countryCode: IR
+
+  sections:
+    Education:
+      - institution: Amirkabir University of Technology (Tehran Polytechnic)
+        location: Tehran, Iran
+        url: https://aut.ac.ir/en
+        area: Mathematics
+        studyType: M.Sc.
+        start_date: 2026
+        end_date: present
+        highlights:
+          - In progress; interests in dynamical systems and manifold learning.
+
+      - institution: University of Tehran
+        location: Tehran, Iran
+        url: https://ut.ac.ir/en
+        area: Mathematics and Applications
+        studyType: B.Sc.
+        start_date: 2022
+        end_date: 2026
+        score: Final-year GPA 17.67/20 (cumulative lower; strong upward trend)
+        highlights:
+          - Thesis - Chaotic Cryptography (grade 20/20). Implemented and modified the Baptista chaotic cryptosystem in Python using a Skew Tent Map; analyzed the security and dynamical properties of the modified scheme.
+          - Advisor - Dr. Gholamreza Rokni Lamouki.
+          - National university entrance exam (Konkor) - rank 387 of ~200,000 (top 0.2%).
+
+    Projects:
+      - name: Chaotic Cryptography (B.Sc. Thesis)
+        summary: Cryptanalysis of Baptista's chaos-based cipher - implemented and modified the original scheme using a Skew Tent Map in Python, analyzed its security and dynamical properties.
+        url: https://github.com/aliztty/Chaotic_Cryptography
+        highlights:
+          - Chaotic dynamical systems and ergodic theory on strange attractors
+          - Security analysis of chaos ciphers
+        start_date: 2025
+        end_date: 2026
+
+      - name: Wiener's Attack on RSA (Personal Study)
+        summary: Implemented cryptanalytic attacks on low-exponent RSA keys in Python using continued fractions and rational approximations.
+        highlights:
+          - Elementary number theory applied to cryptanalysis
+        start_date: 2022
+        end_date: 2022
+
+    Awards:
+      - title: National University Entrance Exam (Konkor) - Rank 387 of ~200,000
+        awarder: Iranian national university entrance examination
+        date: 2021
+        summary: Top 0.2% nationally; admitted to the University of Tehran.
+
+    Certificates:
+      - name: LPIC-1 (equivalent knowledge)
+        issuer: Linux Professional Institute curriculum
+        icon: fa-solid fa-terminal
+
+      - name: LPIC-2 (equivalent knowledge)
+        issuer: Linux Professional Institute curriculum
+        icon: fa-solid fa-server
+
+      - name: Quera Security Hackathon
+        date: 2023-04-01
+        issuer: Quera
+        icon: fa-solid fa-shield-halved
+
+    Skills:
+      - name: Mathematics
+        level: Advanced
+        keywords: "Dynamical Systems, Ergodic Theory, Cryptography, Algebra, Topology, Measure Theory, Manifold Geometry"
+
+      - name: Programming
+        level: Professional
+        keywords: "Python, Bash, Git, LaTeX, Maple"
+
+      - name: Systems
+        level: Professional
+        keywords: "Linux (RHEL/Debian/Arch), networking fundamentals (LPIC-1/2 equivalent)"
+
+    Languages:
+      - name: Persian
+        summary: "Native speaker"
+
+      - name: English
+        summary: "Professional working proficiency"
+
+    Interests:
+      - name: Cryptography
+        keywords: "Cryptanalysis, post-quantum cryptography"
+
+      - name: Manifold Learning
+        keywords: "Geometry-driven methods for data, dimensionality reduction"
+
+      - name: Applied practice
+        keywords: "Recreational CTF competitions (cryptographic challenges, 2022-present)"
